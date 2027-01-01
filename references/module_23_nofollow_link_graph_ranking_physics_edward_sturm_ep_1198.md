@@ -47,6 +47,9 @@ Roof's hypothesis (unverified) is that when a nofollow link is embedded on a pag
 4. **Link Research High-Authority Case Studies (2025, reported, single-source, unverified)**:
    - *BBC Nofollow Link*: Reportedly coincided with brand entity inclusion in Google’s "People Also Search For" (PASF), bumped supporting blog posts 3–5 positions, and faster new URL indexation across the target domain.
    - *gov.uk Nofollow Link*: Reportedly coincided with higher compliance-related keyword rankings, organic tier-2 backlinks from private sector blogs citing gov.uk, and improved B2B lead conversion trust.
+5. **John Mueller's Dec 2017 `noindex, follow` -> `nofollow` Decay & Dooley 3-Way Traffic Test (`kb_get("seo.ai_search.corroboration_cornerstoning")`, Ep. 1,273, Dec 2026)**:
+   - **Confirmed Google Stance (John Mueller, Dec 2017):** Long-term `noindex, follow` pages are eventually treated effectively like `noindex, nofollow` because Google drops the page from its index and stops recrawling/following outbound links. Never rely on long-term `noindex` host pages to pass link-graph value.
+   - **Dooley 3-Way Traffic Test (directional, single-source, unverified ROI):** In an internal ~3-month test reported on Ep. 1,273 (no published test logs or verified ROI), Dooley reported a 4-tier hierarchy: **unlinked mention < nofollow (no traffic) < dofollow (no traffic) < nofollow + real Chrome/Android clickstream traffic** (reportedly outperforming dofollow without traffic). Treat strictly as a directional hypothesis reinforcing §23.1 and §23.3 rather than proven ROI.
 
 ---
 

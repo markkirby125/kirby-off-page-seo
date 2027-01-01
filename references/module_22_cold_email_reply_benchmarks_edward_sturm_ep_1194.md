@@ -4,7 +4,9 @@
 
 These are reported, single-source, unverified benchmarks; treat them as starting hypotheses to test, not rules. Use them as defaults for outbound email this skill generates: link-gap outreach (Module 18), PR syndication pitching (Module 12), guest-post perimeter and cash local outreach (Module 4 §4.16–§4.17).
 
-**Consent Rule (all outreach email):** identify the sender accurately in every message, include a working unsubscribe/opt-out and honour opt-outs promptly, and confirm a lawful basis for the recipient's market before sending (e.g., US CAN-SPAM, UK PECR/UK GDPR).
+**Consent, Lawful-Basis & Domain-Isolation Rule (all outreach email):**
+- **Secondary Outreach Domain Gate:** Send cold outreach sequences strictly from a **warmed, dedicated secondary lookalike domain** with valid SPF, DKIM, and DMARC — **never** from the primary money-site business mailbox (protects primary business deliverability even at `<= 10` sends/day).
+- **US CAN-SPAM vs. UK PECR / UK GDPR Split:** Identify the sender accurately in every message and include a working opt-out honoured promptly. For **US** recipients (CAN-SPAM), use accurate headers/subjects, honour opt-outs within **10 business days**, and include a valid physical postal address. For **UK** B2B outreach, **PECR** permits unsolicited emails to **corporate subscribers** (`Ltd` / `LLP`) with valid sender ID and opt-out, whereas **sole traders and non-LLP partnerships** require **prior opt-in consent**; named corporate addresses (`firstname.lastname@company.co.uk`) remain personal data under **UK GDPR** (requiring a documented lawful basis such as legitimate interests and immediate opt-out compliance).
 
 ### **22.1 The Word-Count Reply Curve**
 
@@ -49,4 +51,6 @@ The ask (link, placement, coverage) arrives only after the value has landed.
 
 ### **22.6 Recipient Targeting**
 
-Pitch **department managers and content editors** — the people who own the page and can say yes unilaterally. CEOs and generic inboxes (`info@`, `contact@`) route to deletion. Identify the page owner before composing; if the owner cannot be identified, the target is not ready for outreach.
+Pitch **department managers and content editors** — the people who own the page and can say yes unilaterally. CEOs and generic inboxes (`info@`, `contact@`) route to deletion. **Skip stale article bylines:** authors and former heads of content routinely leave roles; always verify the *current* Managing Editor, Head of Content, or Content Marketing Director (e.g., via Hunter/LinkedIn) and email `valid` corporate addresses only. Identify the current page owner before composing; if the owner cannot be identified, the target is not ready for outreach.
+
+* **Change-First Editorial Correction Outreach & Hunter.io MCP Workflow:** For factual-correction link outreach (5-change trigger, Two-Part Delegate-Safe Proof Gate, Replacement-Utility Gate, paste-ready fixes, 3-day factual follow-up distinct from Module 18's 10–15d commercial cadence, Hunter.io Full MCP + OOO trap, and SHA-256 pre-send batch hashing), execute `./module_29_editorial_correction_outreach_hunter_mcp.md`.

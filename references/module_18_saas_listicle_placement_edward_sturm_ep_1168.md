@@ -147,9 +147,9 @@ Platform list and anti-AI pitch ban: Module 4 §4.12.F. Human quotes only.
 
 SaaS notes:
 
-* Bandwidth: Connectively (formerly Featured) + Qwoted + HARO. SOS is not required.
-* Featured/Connectively: fewer queries than HARO, higher close if you pitch on time.
-* Connectively has a free tier; judge ROI by BBC/HubSpot-class mentions, not subscription cost.
+* Bandwidth: **HARO** (acquired and restored as a free newsletter by Featured in April 2025 after Cision shut Connectively in December 2024) + revived **`connectively.us`** (relaunched by Featured in May–June 2026 as its standalone expert-answer platform, while `featured.com` repositioned as an AI PR co-pilot; verify current tier/branding before pitching) + **Qwoted**. SOS is not required.
+* `connectively.us` / Featured ecosystem: fewer queries than HARO, higher close if you pitch on time.
+* Judge ROI across HARO, `connectively.us`, and Qwoted by BBC/HubSpot-class mentions, not subscription cost (verify current free-tier availability).
 * Quotes **compound**; paid interviews / sponsored homepage PR on the same domains do not substitute; any paid placement carries `sponsored`/`nofollow` plus clear sponsorship disclosure (Module 12 §12.7).
 * Examples (not guarantees): daily HARO ~1 month → Healthline dofollow + rank spike; HubSpot dofollows via quotes.
 

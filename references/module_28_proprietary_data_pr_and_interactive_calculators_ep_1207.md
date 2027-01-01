@@ -41,18 +41,23 @@ Standard guest-post outreach and directory submissions suffer from steep diminis
      - **E-Commerce (`Exact SKU/Model + Review Roundups`):** Pair proprietary category data PR with hands-on product-testing placements and independent review roundups citing exact SKU/model strings.
      - **B2B SaaS (`Brand + Comparisons/Screenshots`):** Pair proprietary telemetry/benchmark PR with mid-tier `X vs Y` comparison and alternatives listicle insertions (Module 18) supplying real product screenshots and trade-off tables.
    - **Two-Track Budget Split:** Separate off-site execution into **(a) Scalable Mid-Tier Fan-Out Outreach** (Module 18 listicle/comparison insertions targeting the exact URLs surfaced in 3–5x multi-run fan-out clusters) and **(b) Tier-1 Editorial PR & Product Testing** (this module's data studies, calculators, and major media reviews). Evaluate ROI via **Synthesis Recommendation Share** + citations + conversions across **Google AIO (2–4 weeks)** vs. **ChatGPT Search (60–120 days)** propagation windows ([`kirby-seo-telemetry`](../../kirby-seo-telemetry/SKILL.md) Module 15 §15.3).
+4. **Dynamic Branching Survey EMDs (`seotest.ing` Pattern — Ep. 1,273, Dec 2026; directional, single-source; `kb_get("seo.links.passive_link_magnets")`):**
+   - Deploy a fast, anonymous branching industry survey on a clean exact-match or memorable domain (e.g., David Quaid & Mike Hawley's `seotest.ing` splitting agency owners vs. employees), protected by **IP and browser-fingerprint deduplication** to curb ballot stuffing.
+   - Publish live, citable percentage findings (e.g., growth outlook, hiring/layoff sentiment) as a rolling primary dataset journalists, newsletters, and podcasts cite natively.
 
 ---
 
-### **28.2 Interactive Calculators as High-Yield Link Magnets**
+### **28.2 Interactive Calculators & Zero-Gate Utilities as High-Yield Link Magnets**
 
-Interactive utility tools outperform static informational guides by functioning as persistent, shareable reference utilities for an entire vertical:
+Interactive utility tools and downloadable assets outperform static informational guides by functioning as persistent, shareable reference utilities that require a click to execute:
 
-- **The Utility Asset Mechanism**: Calculators that solve high-friction, multi-variable domain equations (e.g., sustainability cost offsets, tax amortizations, real estate yield comparisons) may earn natural citations (directional, single-source, unverified) from industry publications, Reddit discussion hubs, and municipal/educational portals.
-- **Calculator Architectural Constraints**:
-  1. **Client-Side Execution**: Zero-latency calculation using lightweight vanilla JavaScript or React; never hide core outputs behind an email gate.
-  2. **Novel Comparative Logic**: Translate technical inputs into concrete business or personal outcomes (e.g., upfront expenditure vs. 10-year operational savings vs. environmental offset).
-  3. **Embeddable Citation Widget**: Provide clean iframe embed code enabling journalists and industry bloggers to embed the tool directly while attributing the canonical parent domain.
+- **StudioHawk Format Leverage Benchmark (August 2026; `1,203,748` / ~1.2M AI referral sessions across 600+ businesses and 7.5M pages — `kb_get("seo.links.passive_link_magnets")`, directional, verify live study):** Interactive **tools, calculators, and templates earned `7.5×` their proportional share of AI referral traffic** (`#1` of all formats tested), whereas comparison pages ranked 5th of 7.
+- **The Utility Asset Mechanism**: Calculators and ungated utilities that solve high-friction, multi-variable domain equations (e.g., sustainability cost offsets, tax amortizations, real estate yield comparisons, or ready-to-use `.zip` / `.md` packs) may earn natural citations (directional, single-source, unverified) from industry publications, Reddit discussion hubs, and municipal/educational portals.
+- **Calculator & Zero-Gate Utility Architectural Constraints**:
+  1. **Zero-Email-Gate Utility & Above-the-Fold Placement (`<700px`):** Deliver interactive calculators and downloadable `.zip` / `.md` templates with **zero email wall** so users and AI agents can verify and retrieve the asset frictionlessly; place the primary interactive input or download CTA above the fold (`<700px`, directional).
+  2. **Client-Side Execution + Mandatory JS-Disabled HTML Parity Check:** Run zero-latency calculation in lightweight vanilla JS or React/Astro islands, **AND disable JavaScript in DevTools / inspect raw `curl` HTML** to verify that all core copy, static benchmark tables, formulas, and download links remain readable in raw SSR HTML for HTML-only crawlers (`OAI-SearchBot`).
+  3. **Novel Comparative Logic**: Translate technical inputs into concrete business or personal outcomes (e.g., upfront expenditure vs. 10-year operational savings vs. environmental offset).
+  4. **Embeddable Citation Widget**: Provide clean iframe embed code enabling journalists and industry bloggers to embed the tool directly while attributing the canonical parent domain.
 
 ---
 
